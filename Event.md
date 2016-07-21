@@ -1,6 +1,6 @@
-Mithilfe des `Event`-Traits können PHP-Klassen Events auslösen und somit Callback-Funktionen auslösen.
+Mithilfe des `Event`-Traits können PHP-Klassen Events und somit Callback-Funktionen auslösen.
 
-Grundsätzlich kann von außen eine Callback-Funktion für ein Event registriert werden. Sobald die Klasse das Event auslöst wird, werden alle registrieren Callback-Funktionen (zu diesem Event) ausgeführt.
+Grundsätzlich kann von außen eine Callback-Funktion für ein Event registriert werden. Sobald die Klasse das Event auslöst, werden alle registrierten Callback-Funktionen (zu diesem Event) ausgeführt.
 
 ## Events auslösen ##
 
