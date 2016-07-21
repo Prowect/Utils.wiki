@@ -16,7 +16,7 @@ $buffer->start();
 echo "Hello World";
 $buffer->end();
 
-echo"after output Buffer<br/>";
+echo "after output Buffer<br/>";
 
 // Ausgabe
 echo $buffer->getContent();
