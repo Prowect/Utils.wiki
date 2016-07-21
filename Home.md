@@ -4,11 +4,11 @@ Im Folgenden werden alle Utils und deren Verwendung beschrieben.
 
  - [ClassGenerator](ClassGenerator) - Generierung von PHP-Klassen
  - [Event](Event) - Eventsystem / Hooks
- - [ICompiler]() - einheitliches Compiler-Interface
- - [IDataProvider]() - einheitliche Datenzugriffsschnittstelle
  - [OutputBuffer](OutputBuffer) - AusgabeBuffer
 
 ## Funktionen ##
 
  - [array_extract](array_extract) - Extrahieren bestimmter Elemente aus einem Array
  - [class_aliase](class_aliase) - Registrierung mehrerer Class-Aliase (Array)
+
+## Interfaces ##
