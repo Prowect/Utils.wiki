@@ -1,4 +1,4 @@
-Der OutputBuffer ermöglicht das Speichern Ausgaben in Strings. 
+Der OutputBuffer ermöglicht das Speichern von Ausgaben in Strings. 
 
 ## Beispiel
 
