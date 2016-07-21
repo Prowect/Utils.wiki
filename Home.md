@@ -1,4 +1,4 @@
-Im folgenden werden alle Utils und deren Verwendung beschrieben.
+Im Folgenden werden alle Utils und deren Verwendung beschrieben.
 
 ## Klassen ##
 
